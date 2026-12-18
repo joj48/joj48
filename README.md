@@ -40,7 +40,7 @@ To become a software engineer and AI developer who builds intelligent, scalable,
 # 📊 GitHub Stats:
 ![](https://github-readme-stats.shion.dev/api?username=joj48&theme=transparent&hide_border=true&include_all_commits=true&count_private=true)<br/>
 ![](https://streak-stats.demolab.com/?user=joj48&theme=transparent&hide_border=true)<br/>
-![](https://github-readme-stats.shion.dev/api/top-langs/?username=joj48&theme=transparent&hide_border=true&include_all_commits=true&count_private=true&layout=compact)
+
 
 ---
 [![](https://komarev.com/ghpvc/?username=joj48&icon=5&color=7)](https://visitcount.itsvg.in)
